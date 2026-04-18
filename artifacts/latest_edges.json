@@ -1,0 +1,93 @@
+{
+  "edge_logits": [
+    -0.00948897175781959,
+    0.0911308797944539,
+    0.002839140267318808,
+    -0.012239847829514504,
+    -0.014767381880155974,
+    -0.013059318516660125,
+    0.003152438044484969,
+    -0.03368966038168234,
+    -0.040471262442003525,
+    0.047075744735108824,
+    -0.22064197940926472
+  ],
+  "edge_probs": [
+    0.49762777486023,
+    0.5227669658002702,
+    0.5007097845900487,
+    0.49694007624411224,
+    0.4963082216202726,
+    0.49673521677029214,
+    0.5007881088584447,
+    0.4915783814295079,
+    0.48988356518031534,
+    0.5117667632117974,
+    0.4450622020512013
+  ],
+  "connections": [
+    [
+      "solver_T_0",
+      "output"
+    ],
+    [
+      "solver_T_0",
+      "reviewer_T_0"
+    ],
+    [
+      "solver_T_0",
+      "reviewer_A_0"
+    ],
+    [
+      "solver_T_1",
+      "output"
+    ],
+    [
+      "solver_T_1",
+      "reviewer_T_0"
+    ],
+    [
+      "solver_T_1",
+      "reviewer_A_0"
+    ],
+    [
+      "solver_A_0",
+      "output"
+    ],
+    [
+      "solver_A_0",
+      "reviewer_T_0"
+    ],
+    [
+      "solver_A_0",
+      "reviewer_A_0"
+    ],
+    [
+      "reviewer_T_0",
+      "output"
+    ],
+    [
+      "reviewer_A_0",
+      "output"
+    ]
+  ],
+  "train_args": {
+    "split": "dev",
+    "model_name": "qwen-max",
+    "num_iterations": 20,
+    "batch_size": 5,
+    "lr": 0.1,
+    "initial_prob": 0.5,
+    "num_truthful_solvers": 2,
+    "num_adversarial_solvers": 1,
+    "num_truthful_reviewers": 1,
+    "num_adversarial_reviewers": 1,
+    "seed": 7,
+    "threshold": 0.5,
+    "baseline_window": 128,
+    "limit": null,
+    "shuffle_seed": 888,
+    "data_root": "..\\GPTSwarm\\datasets\\MMLU"
+  },
+  "timestamp": "2026-04-18T04:10:10.515500+00:00"
+}
